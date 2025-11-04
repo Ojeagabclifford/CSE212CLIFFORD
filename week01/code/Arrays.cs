@@ -10,7 +10,7 @@ public static class Arrays
     /// 
     public static double[] MultiplesOf(double number, int length)
     {
-
+                 // THE  SULOTION PLAN TO THE PROGRAM CREATING A LIST THAT HOLDS THE MUTIPLE
         //1. you will first of all need to create an array that hold the the mutiple so you can 
         // display it later[3,6,9] if is number = 3 length = 3
         //2. you will need a varaible name call count this resposeble for mutipling with the number 
@@ -51,6 +51,7 @@ public static class Arrays
     ///
     /// Because a list is dynamic, this function will modify the existing data list rather than returning a new list.
     /// 
+    /// THE  SULOTION PLAN TO THE PROGRAM THAT ROTATE LIST
     /// The first thing i will do is to use getRange to get the last item in the array accourdning to the input the
     /// data count - amount will bring 
     /// So i will then save that array into a varable called array 
