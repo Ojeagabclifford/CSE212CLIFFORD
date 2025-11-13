@@ -15,6 +15,8 @@
         _queue.Add(newNode);
     }
 
+
+
     public string Dequeue()
     {
         if (_queue.Count == 0) // Verify the queue is not empty
@@ -23,8 +25,9 @@
         }
 
         // Find the index of the item with the highest priority to remove
-        var highPriorityIndex = 0;
-        for (int index = 1; index < _queue.Count - 1; index++)
+        var highPriorityIndex = 1;
+        
+        for (int index = 0; index < _queue.Count; index++)
         {
             if (_queue[index].Priority >= _queue[highPriorityIndex].Priority)
                 highPriorityIndex = index;

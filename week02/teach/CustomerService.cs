@@ -11,9 +11,10 @@ public class CustomerService {
         // Test Cases
 
         // Test 1
-        // Scenario: 
+        // Scenario: if 
         // Expected Result: 
         Console.WriteLine("Test 1");
+
 
         // Defect(s) Found: 
 
@@ -23,6 +24,7 @@ public class CustomerService {
         // Scenario: 
         // Expected Result: 
         Console.WriteLine("Test 2");
+
 
         // Defect(s) Found: 
 
